@@ -1,18 +1,80 @@
 <!DOCTYPE html>
 <html lang="sv">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Projekt 1</title>
+    <title>Projekt 1 – Kreativt skapande</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        .kreativt-projekt {
+            max-width: 1200px;
+            margin: auto;
+            padding: 80px 25px;
+        }
+
+        .projekt-intro {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .projekt-intro h2 {
+            font-size: 48px;
+            margin: 20px 0;
+        }
+
+        .projekt-intro p {
+            max-width: 650px;
+            margin: 15px auto;
+            line-height: 1.8;
+        }
+
+        .projekt-nummer {
+            font-size: 13px;
+            letter-spacing: 3px;
+        }
+
+        .bildgalleri {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 30px;
+        }
+
+        .bildgalleri img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        .bildgalleri img:hover {
+            transform: scale(1.02);
+        }
+
+        .tillbaka {
+            display: inline-block;
+            margin-bottom: 40px;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        @media (max-width: 768px) {
+            .bildgalleri {
+                grid-template-columns: 1fr;
+            }
+
+            .projekt-intro h2 {
+                font-size: 35px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-    <!-- Navigation -->
     <header>
         <nav>
             <h1 class="logo">Tuva Eliasson</h1>
@@ -26,63 +88,62 @@
         </nav>
     </header>
 
+    <main class="kreativt-projekt">
 
-    <main>
+        <a href="index.html#projekt" class="tillbaka">
+            ← Tillbaka till mina projekt
+        </a>
 
-        <!-- Projekt 1 -->
-        <section class="section">
+        <section class="projekt-intro">
 
-            <h2>Projekt 1</h2>
+            <p class="projekt-nummer">PROJEKT 01</p>
 
-            <p>
-                Här presenterar jag mitt scraping-projekt.
-            </p>
-
-
-            <h3>Om projektet</h3>
+            <h2>Kreativt skapande</h2>
 
             <p>
-                Här kan jag beskriva vad jag ville undersöka,
-                vilken information jag samlade in och varför.
+                Här presenterar jag ett urval av bilder som
+                jag själv har skapat. Ett projekt där jag
+                utforskar kreativitet, visuella uttryck,
+                färg och form.
             </p>
-
-
-            <h3>Scraping</h3>
-
-            <p>
-                Här kommer resultatet från min scraping att visas.
-            </p>
-
-
-            <!--
-                HÄR LÄGGER VI IN DIN SCRAPING
-            -->
-
-
-            <h3>Resultat</h3>
-
-            <p>
-                Här kan jag presentera och analysera resultatet
-                från scrapingen.
-            </p>
-
-
-            <br>
-
-            <a href="index.html#projekt" class="knapp">
-                ← Tillbaka till projekt
-            </a>
 
         </section>
 
+        <!-- Bildgalleri -->
+
+        <div class="bildgalleri">
+
+            <a href="bild1.png" target="_blank" rel="noopener">
+                <img src="bild1.png" alt="Mitt kreativa verk 1">
+            </a>
+
+            <a href="bild2.png" target="_blank" rel="noopener">
+                <img src="bild2.png" alt="Mitt kreativa verk 2">
+            </a>
+
+            <a href="bild3.png" target="_blank" rel="noopener">
+                <img src="bild3.png" alt="Mitt kreativa verk 3">
+            </a>
+
+            <a href="bild4.png" target="_blank" rel="noopener">
+                <img src="bild4.png" alt="Mitt kreativa verk 4">
+            </a>
+
+            <a href="bild5.png" target="_blank" rel="noopener">
+                <img src="bild5.png" alt="Mitt kreativa verk 5">
+            </a>
+
+            <a href="bild6.png" target="_blank" rel="noopener">
+                <img src="bild6.png" alt="Mitt kreativa verk 6">
+            </a>
+
+        </div>
+
     </main>
 
-
-    <!-- Footer -->
     <footer>
         <p>© 2026 Tuva Eliasson. Alla rättigheter reserverade.</p>
     </footer>
 
 </body>
 </html>
-
